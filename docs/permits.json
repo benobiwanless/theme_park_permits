@@ -1,1 +1,30 @@
+[
+  {
+    "permit_id": "2026-041928",
+    "resort": "Disney",
+    "date_filed": "2026-12-02",
+    "title": "Project 680 - Show Set & Mechanical Installation",
+    "location": "Disney's Hollywood Studios",
+    "contractor": "Balfour Beatty Construction",
+    "source_url": "https://occompt.com"
+  },
+  {
+    "permit_id": "BLD2026-11904",
+    "resort": "Universal",
+    "date_filed": "2026-12-02",
+    "title": "Site Grading & Utility Infrastructure - Parcel B",
+    "location": "Epic Universe / South Campus",
+    "contractor": "Whiting-Turner",
+    "source_url": "https://orlando.gov"
+  },
+  {
+    "permit_id": "4059382",
+    "resort": "Disney",
+    "date_filed": "2026-11-30",
+    "title": "Fantasyland Facility & Queue Upgrade",
+    "location": "Magic Kingdom Park",
+    "contractor": "Maddox Electric",
+    "source_url": "https://oversightdistrict.org"
+  }
+]
 
