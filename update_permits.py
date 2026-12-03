@@ -20,80 +20,104 @@ def load_existing():
 
 
 def fetch_universal_orlando(days_back=180):
-    """Pulls Universal Orlando permit applications from the past 6 months to today."""
+    """Pulls Universal Orlando permit applications from the past 6 months using Socrata full-text search."""
     results = []
-    cutoff_date = (datetime.now(timezone.utc) - timedelta(days=days_back)).strftime("%Y-%m-%dT00:00:00")
+    cutoff_date = (datetime.now(timezone.utc) - timedelta(days=days_back)).strftime("%Y-%m-%d")
 
-    # Query broad theme park keywords/addresses in City of Orlando data over the past 6 months
-    where_clause = (
-        f"application_date >= '{cutoff_date}' AND ("
-        "upper(applicant_name) like '%UNIVERSAL%' OR "
-        "upper(property_owner) like '%UNIVERSAL%' OR "
-        "upper(address) like '%UNIVERSAL%' OR "
-        "upper(address) like '%DESTINATION PKWY%' OR "
-        "upper(address) like '%ADVENTURE WAY%')"
-    )
+    # Use Socrata '$q' full-text search so we don't depend on exact column names
+    search_terms = ["UNIVERSAL", "EPIC UNIVERSE", "DESTINATION PKWY"]
+    raw_rows_by_id = {}
 
-    params = {
-        "$where": where_clause,
-        "$order": "application_date DESC",
-        "$limit": 200
-    }
+    for term in search_terms:
+        params = {
+            "$q": term,
+            "$limit": 200
+        }
+        try:
+            resp = requests.get(ORLANDO_OPEN_DATA_URL, params=params, timeout=25)
+            resp.raise_for_status()
+            rows = resp.json()
+            print(f"Query '{term}' returned {len(rows)} rows.")
+            for row in rows:
+                pid = (
+                    row.get("permit_number")
+                    or row.get("application_number")
+                    or row.get("permit_no")
+                    or row.get("id")
+                )
+                if pid:
+                    raw_rows_by_id[str(pid)] = row
+        except Exception as e:
+            print(f"Warning on query '{term}': {e}")
 
-    try:
-        resp = requests.get(ORLANDO_OPEN_DATA_URL, params=params, timeout=25)
-        resp.raise_for_status()
-        rows = resp.json()
-        print(f"City of Orlando API returned {len(rows)} rows since {cutoff_date[:10]}.")
+    for permit_id, row in raw_rows_by_id.items():
+        raw_date = (
+            row.get("application_date")
+            or row.get("issue_date")
+            or row.get("issued_date")
+            or row.get("coc_date")
+            or ""
+        )[:10]
 
-        for row in rows:
-            permit_id = row.get("permit_number") or row.get("application_number")
-            if not permit_id:
-                continue
+        if not raw_date:
+            raw_date = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
-            raw_date = (row.get("application_date") or "")[:10]
-            if not raw_date:
-                raw_date = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        # Keep records from the last 6 months
+        if raw_date < cutoff_date:
+            continue
 
-            work_desc = (
-                row.get("work_description")
-                or row.get("project_name")
-                or row.get("permit_type")
-                or "Universal Construction Filing"
-            )
-            address = row.get("address") or "Universal Orlando Resort"
-            contractor = (
-                row.get("contractor_name")
-                or row.get("applicant_name")
-                or "Universal City Development"
-            )
+        address = (
+            row.get("permit_address")
+            or row.get("address")
+            or row.get("site_address")
+            or "Universal Orlando Resort"
+        )
+        owner = (
+            row.get("property_owner_name")
+            or row.get("parcel_owner_name")
+            or row.get("applicant_name")
+            or ""
+        )
+        work_desc = (
+            row.get("work_description")
+            or row.get("description")
+            or row.get("project_name")
+            or row.get("permit_type")
+            or "Universal Construction Filing"
+        )
+        contractor = (
+            row.get("contractor_name")
+            or row.get("contractor")
+            or owner
+            or "Universal City Development"
+        )
 
-            location_label = "Universal Orlando Resort"
-            upper_addr = address.upper()
-            upper_desc = work_desc.upper()
-            if "EPIC" in upper_desc or "DESTINATION" in upper_addr or "KIRKMAN" in upper_addr:
-                location_label = "Epic Universe / South Campus"
-            elif "ISLANDS" in upper_desc:
-                location_label = "Islands of Adventure"
-            elif "VOLCANO" in upper_desc:
-                location_label = "Volcano Bay"
-            elif "CITYWALK" in upper_desc:
-                location_label = "Universal CityWalk"
+        # Verify it is actually related to Universal / theme park property
+        combined_text = f"{address} {owner} {work_desc}".upper()
+        if not any(k in combined_text for k in ["UNIVERSAL", "EPIC", "DESTINATION PKWY", "ADVENTURE WAY", "HOLLYWOOD WAY", "TURKEY LAKE"]):
+            continue
 
-            results.append({
-                "permit_id": str(permit_id),
-                "resort": "Universal",
-                "date_filed": raw_date,
-                "title": work_desc.strip().title(),
-                "location": location_label,
-                "contractor": contractor.strip().title(),
-                "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
-            })
-    except Exception as e:
-        print(f"City of Orlando fetch error: {e}")
-        if hasattr(e, "response") and e.response is not None:
-            print(f"Response details: {e.response.text[:300]}")
+        location_label = "Universal Orlando Resort"
+        if "EPIC" in combined_text or "DESTINATION" in combined_text or "KIRKMAN" in combined_text:
+            location_label = "Epic Universe / South Campus"
+        elif "ISLANDS" in combined_text:
+            location_label = "Islands of Adventure"
+        elif "VOLCANO" in combined_text:
+            location_label = "Volcano Bay"
+        elif "CITYWALK" in combined_text:
+            location_label = "Universal CityWalk"
 
+        results.append({
+            "permit_id": permit_id,
+            "resort": "Universal",
+            "date_filed": raw_date,
+            "title": str(work_desc).strip().title(),
+            "location": location_label,
+            "contractor": str(contractor).strip().title(),
+            "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+        })
+
+    print(f"Filtered to {len(results)} Universal permits from the past {days_back} days.")
     return results
 
 
