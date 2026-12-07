@@ -1,5 +1,32 @@
 [
   {
+    "permit_id": "MEC2024-14024",
+    "resort": "Universal",
+    "date_filed": "2026-12-07",
+    "title": "Spc: 2 Heater And Pumps Install",
+    "location": "Universal Orlando Resort",
+    "contractor": "Harper Limbach Llc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ELE2026-12494",
+    "resort": "Universal",
+    "date_filed": "2026-12-07",
+    "title": "Spc: B228-22 Enhancements",
+    "location": "Universal Orlando Resort",
+    "contractor": "Honeywell International Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2025-17027",
+    "resort": "Universal",
+    "date_filed": "2026-12-07",
+    "title": "Spc: Pedestrain Bridge #10",
+    "location": "Universal Orlando Resort",
+    "contractor": "Diamond Industrial Services Llc Andiamond Painting",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
     "permit_id": "ENG2025-12498",
     "resort": "Universal",
     "date_filed": "2026-12-06",
