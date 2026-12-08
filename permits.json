@@ -1,5 +1,41 @@
 [
   {
+    "permit_id": "FIR2024-11589",
+    "resort": "Universal",
+    "date_filed": "2026-12-08",
+    "title": "Pp-Bainbridge Sand Lake (Apt Bldg Fire Area B)",
+    "location": "Universal Orlando Resort",
+    "contractor": "Two Way Technology System Corp",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ELE2026-12834",
+    "resort": "Universal",
+    "date_filed": "2026-12-08",
+    "title": "Spc: Uso Suess Meet & Greet",
+    "location": "Universal Orlando Resort",
+    "contractor": "Sciens Orlando Llc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ENG2023-10856",
+    "resort": "Universal",
+    "date_filed": "2026-12-08",
+    "title": "Pp-Bainbridge Sand Lake(Prking Garage Fire Area  A",
+    "location": "Universal Orlando Resort",
+    "contractor": "Bainbridge Construction Llc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ELE2026-12538",
+    "resort": "Universal",
+    "date_filed": "2026-12-08",
+    "title": "Spc: Cw Summer 10'X14' Temp Fb Structure",
+    "location": "Universal Orlando Resort",
+    "contractor": "Edlen Electrical Exhibition Service",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
     "permit_id": "MEC2024-14024",
     "resort": "Universal",
     "date_filed": "2026-12-07",
@@ -3498,6 +3534,15 @@
     "title": "Spc: Row Road Boh 3 Pole Addition 001",
     "location": "Universal Orlando Resort",
     "contractor": "Epitome Networks",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2025-19707",
+    "resort": "Universal",
+    "date_filed": "2026-08-03",
+    "title": "Spc: B740 Roof Replacement",
+    "location": "Universal Orlando Resort",
+    "contractor": "P And A Roofing And Sheet Metal Inc",
     "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
   },
   {
