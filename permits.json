@@ -1,5 +1,23 @@
 [
   {
+    "permit_id": "MEC2026-13743",
+    "resort": "Universal",
+    "date_filed": "2026-12-10",
+    "title": "Annual Facility Permit Universal Volcano Bay",
+    "location": "Volcano Bay",
+    "contractor": "Universal City Development Partners",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ELE2025-14797",
+    "resort": "Universal",
+    "date_filed": "2026-12-10",
+    "title": "Spc: B70 Greeter Outlet",
+    "location": "Universal Orlando Resort",
+    "contractor": "Carter Electric Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
     "permit_id": "ENG2025-13033",
     "resort": "Universal",
     "date_filed": "2026-12-09",
@@ -3336,6 +3354,15 @@
     "title": "Spc: Sound Stage 19",
     "location": "Universal Orlando Resort",
     "contractor": "Arena Americas",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2026-14642",
+    "resort": "Universal",
+    "date_filed": "2026-11-11",
+    "title": "Spc: P830 3- Story Building 51",
+    "location": "Universal Orlando Resort",
+    "contractor": "Pcl Construction Services Inc",
     "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
   },
   {
