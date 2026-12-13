@@ -1,5 +1,23 @@
 [
   {
+    "permit_id": "FIR2026-10883",
+    "resort": "Universal",
+    "date_filed": "2026-12-13",
+    "title": "Spc: B12D Renovation",
+    "location": "Universal Orlando Resort",
+    "contractor": "Fe Moran Inc Fire Protection",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2025-15771",
+    "resort": "Universal",
+    "date_filed": "2026-12-13",
+    "title": "Spc: B-253B Renovation",
+    "location": "Universal Orlando Resort",
+    "contractor": "Acs Builds Llc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
     "permit_id": "ELE2026-15513",
     "resort": "Universal",
     "date_filed": "2026-12-12",
