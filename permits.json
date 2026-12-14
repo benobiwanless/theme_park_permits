@@ -1,5 +1,41 @@
 [
   {
+    "permit_id": "FIR2026-11768",
+    "resort": "Universal",
+    "date_filed": "2026-12-14",
+    "title": "Spc: B-81 External Enhancements",
+    "location": "Universal Orlando Resort",
+    "contractor": "Honeywell International Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2020-20364",
+    "resort": "Universal",
+    "date_filed": "2026-12-14",
+    "title": "Floating Solar Array",
+    "location": "Universal Orlando Resort",
+    "contractor": "Schmidt",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2020-16591",
+    "resort": "Universal",
+    "date_filed": "2026-12-14",
+    "title": "476 Shade Canopies",
+    "location": "Universal Orlando Resort",
+    "contractor": "Arena Event Services Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ELE2026-16332",
+    "resort": "Universal",
+    "date_filed": "2026-12-14",
+    "title": "Spc: B-81 External Enhancements",
+    "location": "Universal Orlando Resort",
+    "contractor": "Honeywell International Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
     "permit_id": "FIR2026-10883",
     "resort": "Universal",
     "date_filed": "2026-12-13",
