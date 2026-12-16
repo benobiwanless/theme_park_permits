@@ -1,5 +1,770 @@
 [
   {
+    "permit_id": "FIR2026-11003",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: Hrh Rock Royalty Club",
+    "location": "Universal Orlando Resort",
+    "contractor": "Pye Barker Fire And Safety Llc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2026-19076",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B66A Interior Enhancement",
+    "location": "Universal Orlando Resort",
+    "contractor": "Sciens Orlando Llc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2026-19075",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B65 Interior Enhancement",
+    "location": "Universal Orlando Resort",
+    "contractor": "Sciens Orlando Llc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "FIR2026-11554",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B-330 Fs Program",
+    "location": "Universal Orlando Resort",
+    "contractor": "Sprinklermatic Florida Llc (Orlando)",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2026-18990",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: Ss23A - Syrup - Gc Services",
+    "location": "Universal Orlando Resort",
+    "contractor": "Bumpass Construction Svc Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "FIR2026-10828",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc- Hhn Chariot",
+    "location": "Universal Orlando Resort",
+    "contractor": "F E Moran Inc Fire Protection",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "MEC2026-11113",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: Universal Finnegans Renovation",
+    "location": "Universal Orlando Resort",
+    "contractor": "Energy Air Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2026-18981",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: T2 - Yougrt - Gc Services",
+    "location": "Universal Orlando Resort",
+    "contractor": "Bumpass Construction Svc Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "MEC2026-11531",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B228-22 Enhancements",
+    "location": "Universal Orlando Resort",
+    "contractor": "Jk2 Holmes Constructors Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "FIR2026-10929",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B53 Interior Enhancements",
+    "location": "Universal Orlando Resort",
+    "contractor": "Fe Moran Inc Fire Protection",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2026-15459",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B-253B Compactor Pad",
+    "location": "Universal Orlando Resort",
+    "contractor": "Acs Builds Llc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ELE2026-11466",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: T2 - Wagon- Gc Services",
+    "location": "Universal Orlando Resort",
+    "contractor": "Edlen Electrical Exhibition Service",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ELE2026-11007",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: T2 - Wagon - Gc Services",
+    "location": "Universal Orlando Resort",
+    "contractor": "Honeywell International Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ELE2026-11006",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: T1 - Shuttle - Gc Services",
+    "location": "Universal Orlando Resort",
+    "contractor": "Honeywell International Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ELE2025-14365",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: Ats Replacement",
+    "location": "Universal Orlando Resort",
+    "contractor": "Electrical Engineering Enterprises Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2026-14056",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B745G Interior Remodel",
+    "location": "Universal Orlando Resort",
+    "contractor": "3D Construction Services Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2026-13838",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B254 Facility Upgrade",
+    "location": "Universal Orlando Resort",
+    "contractor": "Balfour Beatty Construction Llc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "FIR2026-11151",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B22A Interior Renovations",
+    "location": "Universal Orlando Resort",
+    "contractor": "Honeywell International Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2024-14917",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B740 Building Enhancements -Section 3",
+    "location": "Universal Orlando Resort",
+    "contractor": "Advanced Roofing Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "SBF1983-155-450",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B30 Qc/Qa Modifications",
+    "location": "Universal Orlando Resort",
+    "contractor": "Universal City Development Par",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ENG2026-12037",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Universal Construction Filing",
+    "location": "Universal Orlando Resort",
+    "contractor": "Accg Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ELE2026-16276",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B131 - 1D Low Voltage",
+    "location": "Universal Orlando Resort",
+    "contractor": "Telecom Innovations Llc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ELE2026-14666",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B-Ss25 Low Voltage Upgrades",
+    "location": "Universal Orlando Resort",
+    "contractor": "Telecom Innovations Llc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ELE2026-14665",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B-Gate 1-Sidf Low Voltage Upgrades",
+    "location": "Universal Orlando Resort",
+    "contractor": "Telecom Innovations Llc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ELE2026-14662",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B119 Low Voltage",
+    "location": "Universal Orlando Resort",
+    "contractor": "Telecom Innovations Llc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ELE2026-14664",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B124 Low Voltage",
+    "location": "Universal Orlando Resort",
+    "contractor": "Telecom Innovations Llc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ELE2026-14663",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B120A Low Voltage",
+    "location": "Universal Orlando Resort",
+    "contractor": "Telecom Innovations Llc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "FIR2026-10089",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B252B Alarm Verification",
+    "location": "Universal Orlando Resort",
+    "contractor": "Honeywell International Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "PLM2026-13030",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B254B-Rr Renovation",
+    "location": "Universal Orlando Resort",
+    "contractor": "G And G Construction And Design Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ELE2026-16036",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: T25 Low Voltage",
+    "location": "Universal Orlando Resort",
+    "contractor": "Telecom Innovations Llc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ELE2024-16255",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B740 Building Enhancements -Section 1",
+    "location": "Universal Orlando Resort",
+    "contractor": "Advanced Roofing Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2026-14020",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Universal Construction Filing",
+    "location": "Universal Orlando Resort",
+    "contractor": "Harrys Haul",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "MEC2026-12996",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B-81 External Enhancements",
+    "location": "Universal Orlando Resort",
+    "contractor": "Energy Air Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ELE2026-14638",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B110 Low Voltage",
+    "location": "Universal Orlando Resort",
+    "contractor": "Telecom Innovations Llc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "FIR2026-11282",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B3 Interior Renovations",
+    "location": "Universal Orlando Resort",
+    "contractor": "F E Moran Inc Fire Protection",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ELE2026-15239",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B770 - Cw Hub Merch Location",
+    "location": "Universal Orlando Resort",
+    "contractor": "Bright Future Electric Llc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2026-20151",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B131 Elevator Repairs",
+    "location": "Universal Orlando Resort",
+    "contractor": "W W Gay Mechanical Contractor Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "HIS19904140",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Universal Construction Filing",
+    "location": "Universal Orlando Resort",
+    "contractor": "Rainaldi Plumbing Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2026-11372",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: Vb- Exterior Enhancements",
+    "location": "Universal Orlando Resort",
+    "contractor": "M E Construction Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ELE2026-14457",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B-12 - Enhancements",
+    "location": "Universal Orlando Resort",
+    "contractor": "Sign Producers Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "FIR2026-11278",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: Usf Rental Service  - Renovation",
+    "location": "Universal Orlando Resort",
+    "contractor": "Honeywell International Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ELE2026-14456",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: Usf Rental Service  - Renovation",
+    "location": "Universal Orlando Resort",
+    "contractor": "Honeywell International Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ELE2026-13357",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B244 Spur Building - Rs-2404.01",
+    "location": "Universal Orlando Resort",
+    "contractor": "Sciens Orlando Llc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "PLM2026-11008",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B53 Interior Enhancements",
+    "location": "Universal Orlando Resort",
+    "contractor": "Modern Plumbing Industries Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "GAS2026-10311",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: Usf B3 Wardrobe Locker Rooms Ren",
+    "location": "Universal Orlando Resort",
+    "contractor": "Ait Mechanical And Plumbing Llc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2026-17250",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: P830 Building 51",
+    "location": "Universal Orlando Resort",
+    "contractor": "Sign Producers Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2026-19411",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B30 Qc/Qa Modifications",
+    "location": "Universal Orlando Resort",
+    "contractor": "Universal City Development Par",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "FIR2026-10076",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: Lakewood Parking Garage",
+    "location": "Universal Orlando Resort",
+    "contractor": "Wayne Automatic Fire Sprinklers Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ELE2026-13742",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: Usf Park Ave East - 10'X14' Temp Fb Structure",
+    "location": "Universal Orlando Resort",
+    "contractor": "Edlen Electrical Exhibition Service",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ELE2026-13739",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: Usf Lagoon B - 10'X14' Temp Fb Structure",
+    "location": "Universal Orlando Resort",
+    "contractor": "Edlen Electrical Exhibition Service",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2026-15341",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: Usf Lagoon A - 10'X14' Temp Fb Structure",
+    "location": "Universal Orlando Resort",
+    "contractor": "Bumpass Construction Svc Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2026-15340",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: Usf 7Th Ave North - 10'X14' Temp Fb Structure",
+    "location": "Universal Orlando Resort",
+    "contractor": "Bumpass Construction Svc Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "PLM2026-10260",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: Ioa Hippograff Ts Bldg",
+    "location": "Universal Orlando Resort",
+    "contractor": "Heichel Plumbing Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "FIR2026-11494",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B254B-Rr Renovation",
+    "location": "Universal Orlando Resort",
+    "contractor": "F E Moran Inc Fire Protection",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ELE2026-13738",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: Usf Lagoon A - 10'X14' Temp Fb Structure",
+    "location": "Universal Orlando Resort",
+    "contractor": "Edlen Electrical Exhibition Service",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2026-14453",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: Pbh - Roll Up Door",
+    "location": "Universal Orlando Resort",
+    "contractor": "Construction Genes, Llc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "PLM2026-11442",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B3 Interior Renovations",
+    "location": "Universal Orlando Resort",
+    "contractor": "Ait Mechanical And Plumbing Llc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2026-20024",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: Nprom Acs Addition As-2640",
+    "location": "Universal Orlando Resort",
+    "contractor": "Sciens Orlando Llc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2026-20023",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B128 Acs Addition As-2640",
+    "location": "Universal Orlando Resort",
+    "contractor": "Sciens Orlando Llc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2026-20021",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B115 Acs Addition As-2640",
+    "location": "Universal Orlando Resort",
+    "contractor": "Sciens Orlando Llc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "FIR2026-11156",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B3 Interior Renovations",
+    "location": "Universal Orlando Resort",
+    "contractor": "Honeywell International Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ELE2026-12235",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: Project",
+    "location": "Universal Orlando Resort",
+    "contractor": "Tri City Electrical Contractors Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "MEC2026-14041",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B254B-Rr Renovation",
+    "location": "Universal Orlando Resort",
+    "contractor": "Greentech Air Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2025-16789",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B316 Renovation",
+    "location": "Universal Orlando Resort",
+    "contractor": "Jk2 Holmes Constructors Llc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2026-17150",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: Vb B370 Roof Fabric Replacement",
+    "location": "Universal Orlando Resort",
+    "contractor": "Universal City Development Par",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "FIR2024-10138",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Pp-Bainbridge Sand Lake(Apt Bldg Fire Area B)",
+    "location": "Universal Orlando Resort",
+    "contractor": "Precision Fire Systems Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ELE2026-14360",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: Usf P830 Pkg B Maint Bay",
+    "location": "Universal Orlando Resort",
+    "contractor": "Southern Atlantic Electric Company Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "MEC2026-13612",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: Lowes Cep Alteration",
+    "location": "Universal Orlando Resort",
+    "contractor": "Iss Mechanical",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ELE2026-13971",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: Lot F Queue",
+    "location": "Universal Orlando Resort",
+    "contractor": "Telecom Innovations Llc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ELE2026-11835",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B-C-81 Kiosk Sign Lighting - Pf-2503",
+    "location": "Universal Orlando Resort",
+    "contractor": "Carter Electric Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ELE2026-11832",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B-84A Kiosk Sign Lighting - Pf-2503",
+    "location": "Universal Orlando Resort",
+    "contractor": "Carter Electric Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ENG2026-10822",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: Project",
+    "location": "Universal Orlando Resort",
+    "contractor": "Pcl Construction Services Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "MEC2026-11296",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: Pbh Mama Della'S Hood Replacement",
+    "location": "Universal Orlando Resort",
+    "contractor": "Watson And Company Of Central Florida",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2025-21386",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: Cabana Exterior Modification Phase 2",
+    "location": "Universal Orlando Resort",
+    "contractor": "Calic Group Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2018-16802",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Carrier Drive Hotel",
+    "location": "Universal Orlando Resort",
+    "contractor": "Universal Orlando Residences I",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "FIR2026-10195",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B-131 Exterior Enhancements",
+    "location": "Universal Orlando Resort",
+    "contractor": "Honeywell International Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2026-10262",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: Ioa B-289 Controls And Efu Installation And",
+    "location": "Universal Orlando Resort",
+    "contractor": "Harper Limbach Llc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ELE2026-14481",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc:",
+    "location": "Universal Orlando Resort",
+    "contractor": "Carter Electric Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2025-19521",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc:B56A Queue Roll Up Door Replace",
+    "location": "Universal Orlando Resort",
+    "contractor": "Dh Pace Company Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2026-17055",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B760 Facility Drainage Improvement",
+    "location": "Universal Orlando Resort",
+    "contractor": "Accg Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "SBF1983-155-441",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: B261 Interior Enhancements",
+    "location": "Universal Orlando Resort",
+    "contractor": "Universal City Development Par",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "FIR2026-11647",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: Project Mobile Modular Building",
+    "location": "Universal Orlando Resort",
+    "contractor": "Honeywell International Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ENG2026-12357",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: Universal Slip Lane",
+    "location": "Universal Orlando Resort",
+    "contractor": "Universal City Development Par",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "ENG2026-12097",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Road Restoration At Sand Lake Rd And Universal Rd",
+    "location": "Universal Orlando Resort",
+    "contractor": "Stage Door Ii Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2026-11060",
+    "resort": "Universal",
+    "date_filed": "2026-12-16",
+    "title": "Spc: P519 Site Demo",
+    "location": "Universal Orlando Resort",
+    "contractor": "Pcl Construction Services Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
     "permit_id": "FIR2026-11768",
     "resort": "Universal",
     "date_filed": "2026-12-14",
@@ -3618,6 +4383,15 @@
     "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
   },
   {
+    "permit_id": "BLD2026-18024",
+    "resort": "Universal",
+    "date_filed": "2026-11-06",
+    "title": "Spc: City Walk - Five Guys Burger",
+    "location": "Universal Orlando Resort",
+    "contractor": "L And J Awnings And Shade Structures Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
     "permit_id": "BLD2025-20023",
     "resort": "Universal",
     "date_filed": "2026-11-05",
@@ -3649,6 +4423,15 @@
     "resort": "Universal",
     "date_filed": "2026-10-29",
     "title": "Spc: B228-22 Enhancements",
+    "location": "Universal Orlando Resort",
+    "contractor": "Jk2 Holmes Constructors Llc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2025-20215",
+    "resort": "Universal",
+    "date_filed": "2026-10-28",
+    "title": "Spc: Replacement Of Team Member Drop Off Roof",
     "location": "Universal Orlando Resort",
     "contractor": "Jk2 Holmes Constructors Llc",
     "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
@@ -3717,12 +4500,30 @@
     "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
   },
   {
+    "permit_id": "BLD2026-13124",
+    "resort": "Universal",
+    "date_filed": "2026-08-28",
+    "title": "Spc: B700 Compactor Room Enhancement",
+    "location": "Universal Orlando Resort",
+    "contractor": "Fathom Contracting Llc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
     "permit_id": "BLD2025-12787",
     "resort": "Universal",
     "date_filed": "2026-08-28",
     "title": "Spc: P830 Foundation",
     "location": "Universal Orlando Resort",
     "contractor": "Pcl Construction Services Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2026-15350",
+    "resort": "Universal",
+    "date_filed": "2026-08-24",
+    "title": "Spc: Site F Shade Tent",
+    "location": "Universal Orlando Resort",
+    "contractor": "Arena Americas",
     "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
   },
   {
@@ -3858,6 +4659,15 @@
     "title": "Re-Roof",
     "location": "Universal Orlando Resort",
     "contractor": "D And E Precast And Construction Services Inc",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2026-15344",
+    "resort": "Universal",
+    "date_filed": "2026-07-08",
+    "title": "Spc: B57 Courtyard Shade Tent",
+    "location": "Universal Orlando Resort",
+    "contractor": "Arena Americas",
     "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
   },
   {
