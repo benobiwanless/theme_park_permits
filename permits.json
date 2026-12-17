@@ -1,5 +1,23 @@
 [
   {
+    "permit_id": "ELE2026-10217",
+    "resort": "Universal",
+    "date_filed": "2026-12-17",
+    "title": "Spc: B-F53 Kiosk Sign Lighting - Pf-2503",
+    "location": "Universal Orlando Resort",
+    "contractor": "Universal City Development Par, Universal City Development Partners",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
+    "permit_id": "BLD2026-20098",
+    "resort": "Universal",
+    "date_filed": "2026-12-17",
+    "title": "Pp - Gz Tower Orlando",
+    "location": "Universal Orlando Resort",
+    "contractor": "Ues Professional Solutions, Llc.",
+    "source_url": "https://data.cityoforlando.net/Permitting/Permit-Applications/ryhf-m453"
+  },
+  {
     "permit_id": "GAS2026-10198",
     "resort": "Universal",
     "date_filed": "2026-12-17",
